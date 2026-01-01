@@ -1,0 +1,9 @@
+package com.kartbayseven7777.dto;
+
+import lombok.Getter;
+import lombok.Setter;
+
+@Getter @Setter
+public class OrderConvertCriteriaDTO {
+
+}
